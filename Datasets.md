@@ -1,6 +1,5 @@
-# Datasets
-
-From MPH2009, synthetic datasets:
+# Synthetic
+## From MPH2009
 * Swiss roll
 * Helix
 * Twin peaks
