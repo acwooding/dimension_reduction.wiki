@@ -1,4 +1,4 @@
-`
+```
 from src.paths import interim_data_path, processed_data_path
 from PIL import Image
 
@@ -15,4 +15,4 @@ for file in filepath.iterdir():
     target_file = target_dir / (file.stem + target_extension)
     img = Image.open(file)
     img.save(target_file)
-`
+```
