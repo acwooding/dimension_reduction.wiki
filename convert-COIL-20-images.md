@@ -6,7 +6,7 @@ dataset_name = 'coil-20'
 
 filepath = interim_data_path / dataset_name / 'processed_images'
 target_extension = '.png'
-target_dir = processed_data_path / dataset_name.lower() / target_extension.lstrip('.')
+target_dir = processed_data_path / dataset_name / target_extension.lstrip('.')
 
 if not target_dir.exists():
     os.makedirs(target_dir)
