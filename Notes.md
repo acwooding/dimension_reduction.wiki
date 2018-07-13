@@ -1,0 +1,1 @@
+* How to do colorbars in bokeh: https://hub.mybinder.org/user/bokeh-bokeh-notebooks-twurdsox/notebooks/tutorial/03%20-%20Adding%20Annotations.ipynb last cell
