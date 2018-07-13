@@ -1,3 +1,18 @@
+## Timings
+Time to run 
+* PCA
+* MDS
+* tSNE
+* Isomap
+* UMAP
+altogether takes
+* Digits: 2 minutes
+* COIL-20: 8 minutes
+* Frey faces: 4 minutes
+* HIVA: 17 minutes
+* LVQ-PAK Phoneme Dataset: 15 minutes
+as a frame of reference. MNIST and f-MNIST are too big to run MDS on a local machine (pairwise distances).
+
 # Synthetic
 ## From MPH2009
 * Swiss roll
