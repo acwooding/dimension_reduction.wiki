@@ -6,7 +6,7 @@ Time to run
 * Isomap
 * UMAP
 
-altogether takes
+with default settings altogether takes
 * Digits: 2 minutes
 * COIL-20: 8 minutes
 * Frey faces: 4 minutes
