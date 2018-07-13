@@ -5,6 +5,7 @@ Time to run
 * tSNE
 * Isomap
 * UMAP
+
 altogether takes
 * Digits: 2 minutes
 * COIL-20: 8 minutes
