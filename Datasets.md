@@ -12,7 +12,8 @@ with default settings altogether takes
 * Frey faces: 4 minutes
 * HIVA: 17 minutes
 * LVQ-PAK Phoneme Dataset: 15 minutes
-as a frame of reference. MNIST and f-MNIST are too big to run MDS on a local machine (pairwise distances).
+as a frame of reference. 
+* MNIST and f-MNIST are too big to run MDS on a local machine (pairwise distances).
 
 # Synthetic
 ## From MPH2009
