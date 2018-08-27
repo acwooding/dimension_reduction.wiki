@@ -15,3 +15,14 @@ https://towardsdatascience.com/interpretable-machine-learning-with-xgboost-9ec80
 ## Mappings between different embeddings of language
 https://arxiv.org/pdf/1710.04087.pdf
 
+## Model based word embeddings
+https://arxiv.org/pdf/1710.04087.pdf
+
+## word embeddings:
+claim: word2vec's objective is Exponential-family PCA on the integer matrix of co-occurrence counts and that the negative sampling estimator for word2vec model parameters is a factorization of the shifted positive PMI
+
+https://www.cs.jhu.edu/~jason/papers/cotterell+al.eacl17.pdf
+
+## Variational Inference
+"Variational Inference: A Review for Statisticians", https://arxiv.org/pdf/1601.00670.pdf
+
