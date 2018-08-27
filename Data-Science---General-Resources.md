@@ -12,3 +12,6 @@ https://github.com/slundberg/shap
 For those of you wanting to read a general article by the package authors instead of the paper:
 https://towardsdatascience.com/interpretable-machine-learning-with-xgboost-9ec80d148d27
 
+## Mappings between different embeddings of language
+https://arxiv.org/pdf/1710.04087.pdf
+
